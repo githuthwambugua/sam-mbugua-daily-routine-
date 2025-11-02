@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Samuel Mbugua Daily Routine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Samuel Mbugua Daily Routine</h1>
+    <p>Plan your weekly goals and daily dos ✅</p>
+  </header>
+
+  <main>
+    <!-- Day Selector -->
+    <section id="daySelector">
+      <h2>Select Day</h2>
+      <div class="days">
+        <button onclick="changeDay('monday')">Monday</button>
+        <button onclick="changeDay('tuesday')">Tuesday</button>
+        <button onclick="changeDay('wednesday')">Wednesday</button>
+        <button onclick="changeDay('thursday')">Thursday</button>
+        <button onclick="changeDay('friday')">Friday</button>
+        <button onclick="changeDay('saturday')">Saturday</button>
+        <button onclick="changeDay('sunday')">Sunday</button>
+      </div>
+    </section>
+
+    <!-- Daily Goals Section -->
+    <section id="goals">
+      <h2 id="dayTitle">Monday’s Goals</h2>
+      <div class="input-area">
+        <input type="text" id="newGoal" placeholder="Add a new goal...">
+        <button onclick="addGoal()">Add</button>
+      </div>
+      <ul id="goalList"></ul>
+    </section>
+
+    <!-- Daily Dos Section -->
+    <section id="dosSection">
+      <h2>✅ Things To Do</h2>
+      <div class="input-area">
+        <input type="text" id="newDo" placeholder="Add a Do...">
+        <button onclick="addDo()">Add</button>
+      </div>
+      <ul id="doList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by Samuel Mbugua</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
